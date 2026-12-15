@@ -337,9 +337,15 @@ whereas in XPath, they use a single equal sign.
 
 ## Development
 
-Running the tests on Node:
+Development requires npm 12 or later and Node.js 22.22.2 or later in the 22.x
+line, 24.15.0 or later in the 24.x line, or Node.js 26 or later. CI uses Node.js
+26 and npm 12.2.3. If you need to install npm 12, run
+`npm install --global npm@12.2.3 --ignore-scripts` outside this checkout.
+
+Install dependencies and run the tests:
 
 ```shell
+npm ci --ignore-scripts
 npm test
 ```
 
